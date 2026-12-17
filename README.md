@@ -1,16 +1,32 @@
-## Hi there 👋
+### Ying Zhang
 
-<!--
-**SCDO-MEL/SCDO-MEL** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Postgraduate student at **UNSW Sydney** (Financial Technology) and Founder of **SCDO Laboratory** (Melbourne, Australia).
 
-Here are some ideas to get you started:
+#### Research & Engineering Interests
+- Blockchain Systems, EVM Execution & DeFi Security
+- Post-Quantum Cryptography
+- Program Analysis & Static Verification
+- Distributed GPU Sharing & Autonomous AI Research Systems
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Selected Work
+- **SCDO** ([scdo.com.au](https://scdo.com.au)) — Multi-shard EVM blockchain infrastructure, desktop/mobile wallets, and on-chain applications.
+- **Distributed AI Compute** — Exploring fixed-budget sandboxed GPU sharing and optimistic verification around [`karpathy/autoresearch`](https://github.com/karpathy/autoresearch).
+
+#### Links
+- ORCID: [0009-0002-1526-3332](https://orcid.org/0009-0002-1526-3332)
+- LinkedIn: [linkedin.com/in/yingzhang9y9](https://www.linkedin.com/in/yingzhang9y9/)
+- Website: [scdo.com.au](https://scdo.com.au)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
